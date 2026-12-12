@@ -90,15 +90,173 @@
 		<item href="images/cover.svg" id="cover.svg" media-type="image/svg+xml" properties="cover-image"/>
 		<item href="images/logo.svg" id="logo.svg" media-type="image/svg+xml"/>
 		<item href="images/titlepage.svg" id="titlepage.svg" media-type="image/svg+xml"/>
+		<item href="text/1913-and-1914.xhtml" id="1913-and-1914.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/a-friend-of-franks.xhtml" id="a-friend-of-franks.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/a-rotten-deal.xhtml" id="a-rotten-deal.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/a-verse-is-torn-up.xhtml" id="a-verse-is-torn-up.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/abend-di-anni-nouveau.xhtml" id="abend-di-anni-nouveau.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/anything-else.xhtml" id="anything-else.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/at-the-local-board.xhtml" id="at-the-local-board.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/birthdays.xhtml" id="birthdays.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/breakfast-1.xhtml" id="breakfast-1.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/breakfast-2.xhtml" id="breakfast-2.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/breakfast-3.xhtml" id="breakfast-3.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/casey-in-the-field.xhtml" id="casey-in-the-field.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/casual-encounters.xhtml" id="casual-encounters.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/charles-the-first.xhtml" id="charles-the-first.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/clemo-uti.xhtml" id="clemo-uti.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/colophon.xhtml" id="colophon.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+		<item href="text/cora-or-fun-at-a-spa.xhtml" id="cora-or-fun-at-a-spa.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/crossing-the-street.xhtml" id="crossing-the-street.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/delays-are-dangerous.xhtml" id="delays-are-dangerous.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/dinner-bridge.xhtml" id="dinner-bridge.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/docs-breakfast.xhtml" id="docs-breakfast.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/endnotes.xhtml" id="endnotes.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/fish.xhtml" id="fish.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/follies-of-1917.xhtml" id="follies-of-1917.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/getting-acquainted.xhtml" id="getting-acquainted.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/getting-the-dope.xhtml" id="getting-the-dope.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/giants.xhtml" id="giants.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/gloom.xhtml" id="gloom.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/going-west.xhtml" id="going-west.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/horrors-of-war.xhtml" id="horrors-of-war.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/i-gaspiri.xhtml" id="i-gaspiri.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/if-the-flu-doesnt-interfere.xhtml" id="if-the-flu-doesnt-interfere.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/imprint.xhtml" id="imprint.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+		<item href="text/in-a-smoking-compartment.xhtml" id="in-a-smoking-compartment.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/in-the-bleachers.xhtml" id="in-the-bleachers.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/in-the-press-box.xhtml" id="in-the-press-box.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/in-the-stand.xhtml" id="in-the-stand.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/interviewing-jess.xhtml" id="interviewing-jess.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/julius-caesar.xhtml" id="julius-caesar.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/king-henry-the-first.xhtml" id="king-henry-the-first.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/la-bovina.xhtml" id="la-bovina.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/la-follette-of-1917.xhtml" id="la-follette-of-1917.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/la-maledizione-di-pudelaggio.xhtml" id="la-maledizione-di-pudelaggio.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/last-monday.xhtml" id="last-monday.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/little-shavers.xhtml" id="little-shavers.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/moving-day.xhtml" id="moving-day.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/mr-yost-as-umpire.xhtml" id="mr-yost-as-umpire.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/neckties.xhtml" id="neckties.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/not-guilty.xhtml" id="not-guilty.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/on-the-bench.xhtml" id="on-the-bench.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/repartee-at-the-breakfast-table.xhtml" id="repartee-at-the-breakfast-table.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/robert-takes-a-lesson.xhtml" id="robert-takes-a-lesson.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/shall-they-have-the-vote.xhtml" id="shall-they-have-the-vote.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/small-talk-at-breakfast-1.xhtml" id="small-talk-at-breakfast-1.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/small-talk-at-breakfast-2.xhtml" id="small-talk-at-breakfast-2.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/sprightly-conversation.xhtml" id="sprightly-conversation.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/sunday-breakfast.xhtml" id="sunday-breakfast.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/supper.xhtml" id="supper.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/taxidea-americana.xhtml" id="taxidea-americana.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/the-baker-defense.xhtml" id="the-baker-defense.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/the-bull-pen.xhtml" id="the-bull-pen.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/the-fe-mail-carrier.xhtml" id="the-fe-mail-carrier.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/the-follies-of-1913.xhtml" id="the-follies-of-1913.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/the-fox.xhtml" id="the-fox.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/the-gelska-cup.xhtml" id="the-gelska-cup.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/the-last-four-innings.xhtml" id="the-last-four-innings.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/the-lost-poem.xhtml" id="the-lost-poem.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/the-millennium.xhtml" id="the-millennium.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/the-new-brother.xhtml" id="the-new-brother.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/the-outcasts.xhtml" id="the-outcasts.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/the-reporters-revenge.xhtml" id="the-reporters-revenge.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/the-ways-of-a-magnate.xhtml" id="the-ways-of-a-magnate.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/then-and-now.xhtml" id="then-and-now.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/thompsons-vacation.xhtml" id="thompsons-vacation.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/titlepage.xhtml" id="titlepage.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+		<item href="text/tradewind.xhtml" id="tradewind.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/unanimous.xhtml" id="unanimous.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/uncopyright.xhtml" id="uncopyright.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/water-meters.xhtml" id="water-meters.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/well.xhtml" id="well.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/what-do-you-want.xhtml" id="what-do-you-want.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/wotdaell.xhtml" id="wotdaell.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/zanzibar.xhtml" id="zanzibar.xhtml" media-type="application/xhtml+xml"/>
 		<item href="toc.xhtml" id="toc.xhtml" media-type="application/xhtml+xml" properties="nav"/>
 	</manifest>
 	<spine>
 		<itemref idref="titlepage.xhtml"/>
 		<itemref idref="imprint.xhtml"/>
+		<itemref idref="zanzibar.xhtml"/>
+		<itemref idref="in-the-press-box.xhtml"/>
+		<itemref idref="crossing-the-street.xhtml"/>
+		<itemref idref="in-the-stand.xhtml"/>
+		<itemref idref="the-follies-of-1913.xhtml"/>
+		<itemref idref="wotdaell.xhtml"/>
+		<itemref idref="the-ways-of-a-magnate.xhtml"/>
+		<itemref idref="charles-the-first.xhtml"/>
+		<itemref idref="king-henry-the-first.xhtml"/>
+		<itemref idref="getting-the-dope.xhtml"/>
+		<itemref idref="a-rotten-deal.xhtml"/>
+		<itemref idref="a-friend-of-franks.xhtml"/>
+		<itemref idref="the-fox.xhtml"/>
+		<itemref idref="delays-are-dangerous.xhtml"/>
+		<itemref idref="the-reporters-revenge.xhtml"/>
+		<itemref idref="moving-day.xhtml"/>
+		<itemref idref="anything-else.xhtml"/>
+		<itemref idref="gloom.xhtml"/>
+		<itemref idref="1913-and-1914.xhtml"/>
+		<itemref idref="the-last-four-innings.xhtml"/>
+		<itemref idref="last-monday.xhtml"/>
+		<itemref idref="a-verse-is-torn-up.xhtml"/>
+		<itemref idref="the-millennium.xhtml"/>
+		<itemref idref="going-west.xhtml"/>
+		<itemref idref="robert-takes-a-lesson.xhtml"/>
+		<itemref idref="casual-encounters.xhtml"/>
+		<itemref idref="what-do-you-want.xhtml"/>
+		<itemref idref="docs-breakfast.xhtml"/>
+		<itemref idref="shall-they-have-the-vote.xhtml"/>
+		<itemref idref="small-talk-at-breakfast-1.xhtml"/>
+		<itemref idref="small-talk-at-breakfast-2.xhtml"/>
+		<itemref idref="la-follette-of-1917.xhtml"/>
+		<itemref idref="fish.xhtml"/>
+		<itemref idref="mr-yost-as-umpire.xhtml"/>
+		<itemref idref="the-fe-mail-carrier.xhtml"/>
+		<itemref idref="follies-of-1917.xhtml"/>
+		<itemref idref="the-baker-defense.xhtml"/>
+		<itemref idref="horrors-of-war.xhtml"/>
+		<itemref idref="repartee-at-the-breakfast-table.xhtml"/>
+		<itemref idref="water-meters.xhtml"/>
+		<itemref idref="sprightly-conversation.xhtml"/>
+		<itemref idref="the-outcasts.xhtml"/>
+		<itemref idref="at-the-local-board.xhtml"/>
+		<itemref idref="if-the-flu-doesnt-interfere.xhtml"/>
+		<itemref idref="well.xhtml"/>
+		<itemref idref="getting-acquainted.xhtml"/>
+		<itemref idref="la-bovina.xhtml"/>
+		<itemref idref="la-maledizione-di-pudelaggio.xhtml"/>
+		<itemref idref="breakfast-1.xhtml"/>
+		<itemref idref="sunday-breakfast.xhtml"/>
+		<itemref idref="breakfast-2.xhtml"/>
+		<itemref idref="in-a-smoking-compartment.xhtml"/>
+		<itemref idref="the-lost-poem.xhtml"/>
+		<itemref idref="breakfast-3.xhtml"/>
+		<itemref idref="unanimous.xhtml"/>
+		<itemref idref="neckties.xhtml"/>
+		<itemref idref="interviewing-jess.xhtml"/>
+		<itemref idref="the-new-brother.xhtml"/>
+		<itemref idref="supper.xhtml"/>
+		<itemref idref="julius-caesar.xhtml"/>
+		<itemref idref="giants.xhtml"/>
+		<itemref idref="tradewind.xhtml"/>
+		<itemref idref="little-shavers.xhtml"/>
+		<itemref idref="in-the-bleachers.xhtml"/>
+		<itemref idref="birthdays.xhtml"/>
+		<itemref idref="casey-in-the-field.xhtml"/>
+		<itemref idref="on-the-bench.xhtml"/>
+		<itemref idref="then-and-now.xhtml"/>
+		<itemref idref="the-bull-pen.xhtml"/>
+		<itemref idref="thompsons-vacation.xhtml"/>
+		<itemref idref="not-guilty.xhtml"/>
+		<itemref idref="i-gaspiri.xhtml"/>
+		<itemref idref="clemo-uti.xhtml"/>
+		<itemref idref="taxidea-americana.xhtml"/>
+		<itemref idref="cora-or-fun-at-a-spa.xhtml"/>
+		<itemref idref="the-gelska-cup.xhtml"/>
+		<itemref idref="dinner-bridge.xhtml"/>
+		<itemref idref="abend-di-anni-nouveau.xhtml"/>
+		<itemref idref="endnotes.xhtml"/>
 		<itemref idref="colophon.xhtml"/>
 		<itemref idref="uncopyright.xhtml"/>
 	</spine>
