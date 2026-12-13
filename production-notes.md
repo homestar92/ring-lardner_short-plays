@@ -1,0 +1,3 @@
+When personas are inconsistently abbreviated, I expanded them for consistency. Most of these plays were published in newspapers, so abbreviations were very likely done to save column-inches, not for artistic reasons.
+
+Originally, the intention was to combine the dramatis personae for "The Follies of 1913". However, there are so many similarly-named characters in different scenes (The President/The Boston President; The Owner/The Owners; The Manager/A Manager) that I believe it would make each skit more difficult to follow. This particular play is very non-standard and I decided to leave it that way since it's more a collection of skits than one continuous narrative anyway.
