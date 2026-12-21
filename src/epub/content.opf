@@ -90,7 +90,7 @@
 		<item href="images/cover.svg" id="cover.svg" media-type="image/svg+xml" properties="cover-image"/>
 		<item href="images/logo.svg" id="logo.svg" media-type="image/svg+xml"/>
 		<item href="images/titlepage.svg" id="titlepage.svg" media-type="image/svg+xml"/>
-		<item href="text/1913-and-1914.xhtml" id="1913-and-1914.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/play-1913-and-1914.xhtml" id="play-1913-and-1914.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/a-friend-of-franks.xhtml" id="a-friend-of-franks.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/a-rotten-deal.xhtml" id="a-rotten-deal.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/a-verse-is-torn-up.xhtml" id="a-verse-is-torn-up.xhtml" media-type="application/xhtml+xml"/>
@@ -196,7 +196,7 @@
 		<itemref idref="moving-day.xhtml"/>
 		<itemref idref="anything-else.xhtml"/>
 		<itemref idref="gloom.xhtml"/>
-		<itemref idref="1913-and-1914.xhtml"/>
+		<itemref idref="play-1913-and-1914.xhtml"/>
 		<itemref idref="the-last-four-innings.xhtml"/>
 		<itemref idref="last-monday.xhtml"/>
 		<itemref idref="a-verse-is-torn-up.xhtml"/>
