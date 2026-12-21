@@ -2,6 +2,8 @@ When personas are inconsistently abbreviated, I expanded them for consistency. M
 
 Originally, the intention was to combine the dramatis personae for "The Follies of 1913". However, there are so many similarly-named characters in different scenes (The President/The Boston President; The Owner/The Owners; The Manager/A Manager) that I believe it would make each skit more difficult to follow. This particular play is very non-standard and I decided to leave it that way since it's more a collection of skits than one continuous narrative anyway.
 
-Horizontal rules were often used in Lardner's newspaper plays. Per a discussion in the SE mailing list, we decided that these could be represented by  placing them in an unsemanticated td tag with colspan="2"
+Horizontal rules were often used in Lardner's newspaper plays. Per a discussion in the SE mailing list, we decided that these could be represented by placing them in an unsemanticated td tag with colspan="2".
 
 1913 and 1914 were technically published as two plays, printed back-to-back in the same column in the Chicago Tribune on 1914-05-17. However, Lardner scholarship (The Sense of Nonsense: An Annotated Edition of Ring W. Lardner’s Short Plays. Scott Topping, Western Michigan University, 2001) regards them as one play and one finds when reading them that they really work better when treated as two acts of the same play. As such, I combined the dramatis personae (both instances were completely identical) and treated them as two acts in the same play, consistent with the limited scholarship that exists on the subject.
+
+The Bull Pen originally featured the real-life cast from its debut performance when published. Per SE standards, this has been removed editorially.
