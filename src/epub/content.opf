@@ -150,7 +150,7 @@
 		<item href="text/supper.xhtml" id="supper.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/taxidea-americana.xhtml" id="taxidea-americana.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/the-baker-defense.xhtml" id="the-baker-defense.xhtml" media-type="application/xhtml+xml"/>
-		<item href="text/the-bull-pen.xhtml" id="the-bull-pen.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/the-bullpen.xhtml" id="the-bullpen.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/the-fe-mail-carrier.xhtml" id="the-fe-mail-carrier.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/the-follies-of-1913.xhtml" id="the-follies-of-1913.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/the-fox.xhtml" id="the-fox.xhtml" media-type="application/xhtml+xml"/>
@@ -246,7 +246,7 @@
 		<itemref idref="casey-in-the-field.xhtml"/>
 		<itemref idref="on-the-bench.xhtml"/>
 		<itemref idref="then-and-now.xhtml"/>
-		<itemref idref="the-bull-pen.xhtml"/>
+		<itemref idref="the-bullpen.xhtml"/>
 		<itemref idref="thompsons-vacation.xhtml"/>
 		<itemref idref="not-guilty.xhtml"/>
 		<itemref idref="i-gaspiri.xhtml"/>
