@@ -200,3 +200,26 @@ p span.i2{
 .telegram{
 	font-variant: all-small-caps;
 }
+
+/* bridgeheads */
+
+[epub|type~="se:bridgehead"]{
+	display: inline-block;
+	font-style: italic;
+	max-width: 60%;
+	text-align: justify;
+	text-indent: 0;
+}
+
+[epub|type~="se:bridgehead"] i{
+	font-style: normal;
+}
+
+[epub|type~="z3998:hymn"] [epub|type~="se:bridgehead"],
+[epub|type~="z3998:poem"] [epub|type~="se:bridgehead"],
+[epub|type~="z3998:song"] [epub|type~="se:bridgehead"],
+[epub|type~="z3998:verse"] [epub|type~="se:bridgehead"]{
+	text-align: justify;
+}
+
+/* end bridgeheads */
