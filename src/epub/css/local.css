@@ -158,6 +158,11 @@ section[epub|type~="z3998:scene"] > p{
 	}
 }
 
+/* adding this so that italics inside the dramatis personae still stand out */
+[epub|type~="z3998:dramatis-personae"] ul li i{
+	font-style: normal;
+}
+
 /* poetry, verse */
 [epub|type~="z3998:poem"] p,
 [epub|type~="z3998:verse"] p,
