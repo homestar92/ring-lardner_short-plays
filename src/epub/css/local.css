@@ -2,8 +2,7 @@
 @namespace epub "http://www.idpf.org/2007/ops";
 
 /* Plays, Drama */
-[epub|type~="z3998:drama"] table,
-table[epub|type~="z3998:drama"]{
+[epub|type~="z3998:drama"] table{
 	border-collapse: collapse;
 	margin: 1em auto;
 	width: 100%;
@@ -42,7 +41,6 @@ table[epub|type~="z3998:drama"]{
 }
 
 [epub|type~="z3998:stage-direction"] [epub|type~="z3998:persona"],
-em [epub|type~="z3998:persona"],
 i [epub|type~="z3998:persona"]{
 	font-style: normal;
 }
@@ -125,18 +123,6 @@ section[epub|type~="z3998:scene"] > p{
 
 /* Custom dramatis personae styling */
 @supports(display: flex){
-	@media(min-width: 35rem){
-		[epub|type~="z3998:dramatis-personae"] > div{
-			display: flex;
-			justify-content: center;
-		}
-
-		[epub|type~="z3998:dramatis-personae"] > div > section{
-			flex-grow: 1;
-			max-width: 30em;
-		}
-	}
-
 	.group{
 		align-items: center;
 		display: flex;
@@ -164,20 +150,16 @@ section[epub|type~="z3998:scene"] > p{
 }
 
 /* poetry, verse */
-[epub|type~="z3998:poem"] p,
 [epub|type~="z3998:verse"] p,
 [epub|type~="z3998:song"] p{
 	text-align: initial;
 	text-indent: 0;
 }
 
-[epub|type~="z3998:poem"] p + p,
-[epub|type~="z3998:verse"] p + p,
 [epub|type~="z3998:song"] p + p{
 	margin-top: 1em;
 }
 
-[epub|type~="z3998:poem"] p > span,
 [epub|type~="z3998:verse"] p > span,
 [epub|type~="z3998:song"] p > span{
 	display: block;
@@ -185,7 +167,6 @@ section[epub|type~="z3998:scene"] > p{
 	text-indent: -1em;
 }
 
-[epub|type~="z3998:poem"] p > span + br,
 [epub|type~="z3998:verse"] p > span + br,
 [epub|type~="z3998:song"] p > span + br{
 	display: none;
@@ -216,17 +197,6 @@ p span.i2{
 	text-indent: 0;
 }
 
-[epub|type~="se:bridgehead"] i{
-	font-style: normal;
-}
-
-[epub|type~="z3998:hymn"] [epub|type~="se:bridgehead"],
-[epub|type~="z3998:poem"] [epub|type~="se:bridgehead"],
-[epub|type~="z3998:song"] [epub|type~="se:bridgehead"],
-[epub|type~="z3998:verse"] [epub|type~="se:bridgehead"]{
-	text-align: justify;
-}
-
 /* end bridgeheads */
 
 /* All epigraphs */
@@ -235,7 +205,6 @@ p span.i2{
 	hyphens: none;
 }
 
-[epub|type~="epigraph"] em,
 [epub|type~="epigraph"] i{
 	font-style: normal;
 }
@@ -253,22 +222,15 @@ p span.i2{
 /* End all epigraphs */
 
 /* Epigraphs in section headers */
-article > header [epub|type~="epigraph"],
-section > header [epub|type~="epigraph"]{
+article > header [epub|type~="epigraph"]{
 	display: inline-block;
 	margin: auto;
 	max-width: 80%;
 	text-align: initial;
 }
 
-article > header [epub|type~="epigraph"] + *,
-section > header [epub|type~="epigraph"] + *{
-	margin-top: 3em;
-}
-
 @supports(display: table){
-	article > header [epub|type~="epigraph"],
-	section > header [epub|type~="epigraph"]{
+	article > header [epub|type~="epigraph"]{
 		display: table;
 	}
 }
@@ -284,14 +246,8 @@ tr.together td{
 	vertical-align: middle;
 }
 
-tr.together td:only-child,
 tr.together td + td{
 	border-left: 1px solid;
-}
-
-.together + .together td[rowspan],
-.together + .together td[rowspan] + td{
-	padding-top: .5em;
 }
 
 [epub|type~="z3998:drama"] .together td:last-child{
