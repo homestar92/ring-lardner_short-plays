@@ -7,3 +7,5 @@ Horizontal rules were often used in Lardner's newspaper plays. Per a discussion 
 1913 and 1914 were technically published as two plays, printed back-to-back in the same column in the Chicago Tribune on 1914-05-17. However, Lardner scholarship (The Sense of Nonsense: An Annotated Edition of Ring W. Lardner’s Short Plays. Scott Topping, Western Michigan University, 2001) regards them as one play and one finds when reading them that they really work better when treated as two acts of the same play. As such, I combined the dramatis personae (both instances were completely identical) and treated them as two acts in the same play, consistent with the limited scholarship that exists on the subject.
 
 The Bull Pen originally featured the real-life cast from its debut performance when published. Per SE standards, this has been removed editorially.
+
+Cora and Repartee at the Breakfast Table have an extra line in their Dramatis Personae headers. I followed the example of R.U.R. by Karel Čapek in order to handle that consistently.
