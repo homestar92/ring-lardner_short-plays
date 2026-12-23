@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<se-lint-ignore>
+	<file path="at-the-local-board.xhtml">
+		<ignore code="s-012">
+			<reason>hr elements in plays are unusual. Putting it in a row with colspan 2 was the suggestion from the mailing list thread.</reason>
+		</ignore>
+	</file>
+	<file path="breakfast-1.xhtml">
+		<ignore code="s-012">
+			<reason>hr elements in plays are unusual. Putting it in a row with colspan 2 was the suggestion from the mailing list thread.</reason>
+		</ignore>
+	</file>
+	<file path="breakfast-2.xhtml">
+		<ignore code="s-012">
+			<reason>hr elements in plays are unusual. Putting it in a row with colspan 2 was the suggestion from the mailing list thread.</reason>
+		</ignore>
+	</file>
+	<file path="casual-encounters.xhtml">
+		<ignore code="s-012">
+			<reason>hr elements in plays are unusual. Putting it in a row with colspan 2 was the suggestion from the mailing list thread.</reason>
+		</ignore>
+	</file>
+	<file path="horrors-of-war.xhtml">
+		<ignore code="s-012">
+			<reason>hr elements in plays are unusual. Putting it in a row with colspan 2 was the suggestion from the mailing list thread.</reason>
+		</ignore>
+	</file>
+	<file path="in-the-bleachers.xhtml">
+		<ignore code="s-012">
+			<reason>hr elements in plays are unusual. Putting it in a row with colspan 2 was the suggestion from the mailing list thread.</reason>
+		</ignore>
+	</file>
+	<file path="la-bovina.xhtml">
+		<ignore code="s-012">
+			<reason>hr elements in plays are unusual. Putting it in a row with colspan 2 was the suggestion from the mailing list thread.</reason>
+		</ignore>
+	</file>
+	<file path="la-maledizione-di-pudelaggio.xhtml">
+		<ignore code="s-012">
+			<reason>hr elements in plays are unusual. Putting it in a row with colspan 2 was the suggestion from the mailing list thread.</reason>
+		</ignore>
+	</file>
+	<file path="last-monday.xhtml">
+		<ignore code="s-012">
+			<reason>hr elements in plays are unusual. Putting it in a row with colspan 2 was the suggestion from the mailing list thread.</reason>
+		</ignore>
+	</file>
+	<file path="moving-day.xhtml">
+		<ignore code="s-012">
+			<reason>hr elements in plays are unusual. Putting it in a row with colspan 2 was the suggestion from the mailing list thread.</reason>
+		</ignore>
+	</file>
+	<file path="robert-takes-a-lesson.xhtml">
+		<ignore code="s-012">
+			<reason>hr elements in plays are unusual. Putting it in a row with colspan 2 was the suggestion from the mailing list thread.</reason>
+		</ignore>
+	</file>
+	<file path="small-talk-at-breakfast-2.xhtml">
+		<ignore code="s-012">
+			<reason>hr elements in plays are unusual. Putting it in a row with colspan 2 was the suggestion from the mailing list thread.</reason>
+		</ignore>
+	</file>
+	<file path="sunday-breakfast.xhtml">
+		<ignore code="s-012">
+			<reason>hr elements in plays are unusual. Putting it in a row with colspan 2 was the suggestion from the mailing list thread.</reason>
+		</ignore>
+	</file>
+	<file path="supper.xhtml">
+		<ignore code="s-012">
+			<reason>hr elements in plays are unusual. Putting it in a row with colspan 2 was the suggestion from the mailing list thread.</reason>
+		</ignore>
+	</file>
+	<file path="the-fe-mail-carrier.xhtml">
+		<ignore code="s-012">
+			<reason>hr elements in plays are unusual. Putting it in a row with colspan 2 was the suggestion from the mailing list thread.</reason>
+		</ignore>
+	</file>
+	<file path="the-last-four-innings.xhtml">
+		<ignore code="s-012">
+			<reason>hr elements in plays are unusual. Putting it in a row with colspan 2 was the suggestion from the mailing list thread.</reason>
+		</ignore>
+	</file>
+	<file path="the-lost-poem.xhtml">
+		<ignore code="s-012">
+			<reason>hr elements in plays are unusual. Putting it in a row with colspan 2 was the suggestion from the mailing list thread.</reason>
+		</ignore>
+	</file>
+	<file path="the-outcasts.xhtml">
+		<ignore code="s-012">
+			<reason>hr elements in plays are unusual. Putting it in a row with colspan 2 was the suggestion from the mailing list thread.</reason>
+		</ignore>
+	</file>
+	<file path="well.xhtml">
+		<ignore code="s-012">
+			<reason>hr elements in plays are unusual. Putting it in a row with colspan 2 was the suggestion from the mailing list thread.</reason>
+		</ignore>
+	</file>
+</se-lint-ignore>
