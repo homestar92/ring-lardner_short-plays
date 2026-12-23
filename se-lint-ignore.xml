@@ -29,6 +29,10 @@
 		<ignore code="s-012">
 			<reason>hr elements in plays are unusual. Putting it in a row with colspan 2 was the suggestion from the mailing list thread.</reason>
 		</ignore>
+		<ignore code="t-053">
+			<line>75</line>
+			<reason>Per SEMoS 7.6.6.5.2, an inline stage direction that is an interjection does not begin with a capital letter and does not need ending punctuation.</reason>
+		</ignore>
 	</file>
 	<file path="la-bovina.xhtml">
 		<ignore code="s-012">
