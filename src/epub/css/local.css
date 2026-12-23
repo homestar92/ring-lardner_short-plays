@@ -298,3 +298,24 @@ tr.together td + td{
 	padding-left: .5em;
 }
 /* End Together */
+
+/* Songs with verses */
+[epub|type~="z3998:song"] div + div{
+	margin-top: 1em;
+}
+
+[epub|type~="z3998:song"] header p{
+	font-style: italic;
+	text-align: right;
+}
+
+[epub|type~="z3998:song"] header p::before{
+	content: "(";
+	font-style: normal;
+}
+
+[epub|type~="z3998:song"] header p::after{
+	content: ")";
+	font-style: normal;
+}
+/* End Songs with verses */
