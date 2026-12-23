@@ -9,3 +9,5 @@ Horizontal rules were often used in Lardner's newspaper plays. Per a discussion 
 The Bull Pen originally featured the real-life cast from its debut performance when published. Per SE standards, this has been removed editorially.
 
 Cora and Repartee at the Breakfast Table have an extra line in their Dramatis Personae headers. I followed the example of R.U.R. by Karel Čapek in order to handle that consistently.
+
+When multiple named personas were listed in the persona column in list form (for example, "Shylock and Padlock") I removed commas, the word "and" and separated them with br tags as specified in the "Complex Drama Formatting" guide.
