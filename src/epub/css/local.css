@@ -188,7 +188,6 @@ p span.i2{
 }
 
 /* bridgeheads */
-
 [epub|type~="se:bridgehead"]{
 	display: inline-block;
 	font-style: italic;
@@ -196,7 +195,6 @@ p span.i2{
 	text-align: justify;
 	text-indent: 0;
 }
-
 /* end bridgeheads */
 
 /* All epigraphs */
@@ -218,7 +216,6 @@ p span.i2{
 [epub|type~="epigraph"] cite i{
 	font-style: italic;
 }
-
 /* End all epigraphs */
 
 /* Epigraphs in section headers */
