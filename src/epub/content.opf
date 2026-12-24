@@ -48,7 +48,170 @@
 		</dc:description>
 		<dc:language>en-US</dc:language>
 		<dc:source>https://scholarworks.wmich.edu/cgi/viewcontent.cgi?article=2394&amp;context=dissertations</dc:source>
-		<dc:source>PAGE_SCANS_URL</dc:source>
+		<!-- Zanzibar -->
+		<dc:source>https://archive.org/details/zanzibar1/zanzibar1</dc:source>
+		<!-- In the Press Box, n40 -->
+		<dc:source>https://archive.org/details/bostonamerican19110730</dc:source>
+		<!-- Crossing the Street, n24 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1913-08-24_72_34</dc:source>
+		<!-- In the Stand, n12 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1913-10-17_72_249</dc:source>
+		<!-- The Follies of 1913, n16 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1913-12-28_72_52</dc:source>
+		<!-- Wotdaell?, n7 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1914-01-14_73_12</dc:source>
+		<!-- The Ways of a Magnate, n13 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1914-02-07_73_33</dc:source>
+		<!-- Charles the First, n9 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1914-02-12_73_37</dc:source>
+		<!-- King Henry the First, n20 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1914-02-15_73_7</dc:source>
+		<!-- Getting the Dope, n20 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1914-02-22_73_8</dc:source>
+		<!-- A Rotten Deal, n20 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1914-03-01_73_9</dc:source>
+		<!-- A Friend of Frank’s, n20 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1914-03-08_73_9</dc:source>
+		<!-- The Fox, n20 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1914-03-15_73_10</dc:source>
+		<!-- Delays Are Dangerous, n20 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1914-03-22_73_11</dc:source>
+		<!-- The Reporter’s Revenge, n23 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1914-04-12_73_14</dc:source>
+		<!-- Moving Day, n16 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1914-05-01_73_103</dc:source>
+		<!-- Anything Else?, n13 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1914-05-09_73_110</dc:source>
+		<!-- Gloom, n14 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1914-05-15_73_115</dc:source>
+		<!-- 1913 and 1914, n20 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1914-05-17_73_18</dc:source>
+		<!-- The Last Four Innings (Part 1), n13 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1914-07-23_73_174</dc:source>
+		<!-- The Last Four Innings (Part 2), n8 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1914-07-24_73_175</dc:source>
+		<!-- The Last Four Innings (Part 3), n14 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1914-07-25_73_176</dc:source>
+		<!-- Last Monday (The Sox Second), n13 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1914-08-06_73_186</dc:source>
+		<!-- Last Monday (The Sox Sixth), n10 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1914-08-07_73_187</dc:source>
+		<!-- Last Monday (The Athletic Eighth), n13 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1914-08-08_73_188</dc:source>
+		<!-- A Verse Is Torn Up, n12 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1914-10-07_73_239</dc:source>
+		<!-- The Millennium, n7 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1914-10-21_73_251</dc:source>
+		<!-- Going West, n7 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1914-11-03_73_262_0</dc:source>
+		<!-- Robert Takes a Lesson, n8 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1915-01-09_74_8</dc:source>
+		<!-- Casual Encounters, n17 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1915-05-08_74_110</dc:source>
+		<!-- What Do You Want?, n7 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1915-09-04_74_212</dc:source>
+		<!-- Doc’s Breakfast, n9 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1916-01-08_75_7</dc:source>
+		<!-- Shall They Have the Vote?, n14 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1916-12-20_75_304</dc:source>
+		<!-- Small Talk at Breakfast (I), n15 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1917-01-10_76_9</dc:source>
+		<!-- Small Talk at Breakfast (II), n8 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1917-01-20_76_18</dc:source>
+		<!-- La Follette of 1917, n13 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1917-03-07_76_57</dc:source>
+		<!-- Fish, n12 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1917-05-03_76_106</dc:source>
+		<!-- Mr. Yost as Umpire, n17 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1917-11-28_76_285</dc:source>
+		<!-- The Fe-Mail Carrier, n14 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1917-12-12_76_297</dc:source>
+		<!-- Follies of 1917, n10 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1917-12-30_76_52</dc:source>
+		<!-- The Baker Defense, n8 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1918-01-15_77_13</dc:source>
+		<!-- Horrors of War, n18 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1918-01-30_77_25</dc:source>
+		<!-- Repartee at the Breakfast Table, n13 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1918-02-16_77_41</dc:source>
+		<!-- Water Meters, n17 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1918-02-26_77_49</dc:source>
+		<!-- Sprightly Conversation, n10 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1918-03-15_77_64</dc:source>
+		<!-- The Outcasts, n18 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1918-10-01_77_235</dc:source>
+		<!-- At the Local Board, n12 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1918-10-10_77_243</dc:source>
+		<!-- If the Flu Doesn’t Interfere, n13 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1918-10-17_77_249</dc:source>
+		<!-- Well!, n10 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1918-10-22_77_253</dc:source>
+		<!-- Getting Acquainted, n10 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1918-11-21_77_279</dc:source>
+		<!-- La Bovina (Act I), n14 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1918-12-13_77_298</dc:source>
+		<!-- La Bovina (Act II), n11 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1918-12-14_77_299</dc:source>
+		<!-- La Maledizione di Pudelaggio (Act I), n13 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1918-12-24_77_307</dc:source>
+		<!-- La Maledizione di Pudelaggio (Act II), n18 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1918-12-25_77_308</dc:source>
+		<!-- Breakfast (I), n12 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1919-01-08_78_7</dc:source>
+		<!-- Sunday Breakfast, n17 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1919-02-04_78_30</dc:source>
+		<!-- Breakfast (II), n16 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1919-02-14_78_39</dc:source>
+		<!-- In a Smoking Compartment, n15 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1919-02-22_78_46</dc:source>
+		<!-- The Lost Poem, n19 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1919-02-26_78_49</dc:source>
+		<!-- Breakfast (III), n15 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1919-02-28_78_51</dc:source>
+		<!-- Unanimous, n10 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1919-03-06_78_56</dc:source>
+		<!-- Neckties, n16 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1919-03-23_78_12</dc:source>
+		<!-- Interviewing Jess, n19 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1919-03-29_78_76</dc:source>
+		<!-- The New Brother, n16 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1919-03-30_78_13</dc:source>
+		<!-- Supper, n16 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1919-04-13_78_15</dc:source>
+		<!-- Julius Caesar, n19 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1919-04-15_78_90</dc:source>
+		<!-- Giants, n16 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1919-04-20_78_16</dc:source>
+		<!-- Tradewind, n16 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1919-04-27_78_17</dc:source>
+		<!-- Little Shavers, n16 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1919-05-04_78_18</dc:source>
+		<!-- In the Bleachers, n18 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1919-05-09_78_111</dc:source>
+		<!-- Birthdays, n16 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1919-05-11_78_19</dc:source>
+		<!-- Casey in the Field, n13 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1919-05-13_78_114</dc:source>
+		<!-- On the Bench, n17 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1919-06-01_78_22</dc:source>
+		<!-- Then and Now, n16 -->
+		<dc:source>https://archive.org/details/per_chicago-daily-tribune_1919-06-08_78_23</dc:source>
+		<!-- The Bullpen (HathiTrust volume mdp.39015023578381, v.83 1922 Jul–Dec); seq 176 -->
+		<dc:source>https://catalog.hathitrust.org/Record/000056566</dc:source>
+		<!-- Thompson’s Vacation, n83 -->
+		<dc:source>https://archive.org/details/sim_cosmopolitan_cosmopolitan_1922-09_73_3</dc:source>
+		<!-- Not Guilty, n69 -->
+		<dc:source>https://archive.org/details/sim_cosmopolitan_cosmopolitan_1923-01_74_1</dc:source>
+		<!-- I. Gaspiri / Clemo Uti—“The Water Lillies” / Taxidea Americana -->
+		<dc:source>https://archive.org/details/whatofit0000ring_h9e3</dc:source>
+		<!-- Cora, or Fun at a Spa, n47 -->
+		<dc:source>https://archive.org/details/sim_vanity-fair_1925-06_24_4</dc:source>
+		<!-- The Gelska Cup (HathiTrust volume mdp.39015034750029, v.85 1925 Jan–Jun); seq 940 -->
+		<dc:source>https://catalog.hathitrust.org/Record/000548237</dc:source>
+		<!-- Dinner Bridge, n18 -->
+		<dc:source>https://archive.org/details/sim_new-republic_1927-07-20_51_659</dc:source>
+		<!-- Abend di Anni Nouveau, page 3 -->
+		<dc:source>https://archive.org/details/brooklyn-eagle-1928-12-30-1</dc:source>
 		<meta property="schema:wordCount">WORD_COUNT</meta>
 		<meta property="schema:educationalLevel">READING_EASE</meta>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
