@@ -28,54 +28,48 @@
 		<meta property="schema:accessibilityFeature">unlocked</meta>
 		<meta property="schema:accessibilityHazard">none</meta>
 		<meta property="schema:accessibilitySummary">This publication conforms to WCAG 2.2 Level AA.</meta>
+		<meta property="schema:additionalType">http://schema.org/Collection</meta>
 		<dc:title id="title">Short Plays</dc:title>
 		<meta property="file-as" refines="#title">Short Plays</meta>
-		<dc:subject id="subject-1">SUBJECT_1</dc:subject>
-		<dc:subject id="subject-2">SUBJECT_2</dc:subject>
+		<dc:subject id="subject-1">Baseball</dc:subject>
+		<dc:subject id="subject-2">Experimental drama</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
-		<meta property="term" refines="#subject-1">SUBJECT_1_LCSH_ID</meta>
+		<meta property="term" refines="#subject-1">sh85012026</meta>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
-		<meta property="term" refines="#subject-2">SUBJECT_2_LCSH_ID</meta>
-		<meta property="schema:genre">TAG</meta>
-		<meta property="schema:abstract">DESCRIPTION</meta>
+		<meta property="term" refines="#subject-2">sh87001887</meta>
+		<meta property="schema:genre">Comedy</meta>
+		<meta property="schema:genre">Drama</meta>
+		<meta property="schema:genre">Satire</meta>
+		<meta property="schema:genre">Shorts</meta>
+		<meta property="schema:abstract">A collection of short plays by Ring Lardner.</meta>
 		<dc:description>
-			LONG_DESCRIPTION
+			&lt;p&gt;While he is best known for his &lt;a href="https://standardebooks.org/ebooks/ring-lardner/short-fiction"&gt;short fiction&lt;/a&gt;, the majority of &lt;a href="https://standardebooks.org/ebooks/ring-lardner"&gt;Ring Lardner’s&lt;/a&gt; early published work was in the world of journalism. His first job that saw regular publication of his writing began in 1905 when he started contributing to the &lt;i&gt;South Bend Times&lt;/i&gt;, where he would eventually become the paper’s sports editor. In 1913, he took over the &lt;i&gt;Chicago Tribune&lt;/i&gt;’s daily “In the Wake of the News” column, which has continued to run for over a century after his departure. Though it was nominally a sports column, Lardner used his position with the Wake as a creative outlet for comedy, reportage, &lt;a href="https://standardebooks.org/ebooks/ring-lardner/poetry"&gt;poetry&lt;/a&gt;, and short plays. Initially his contributions to the column were focused on Chicago-area sports, especially baseball. However, over time, Lardner found creative freedom to explore broader subjects and would write poetry and sketches about not only sports, but also conversations at home with his children, commentary on life as a newspaper contributor with daily column-inch quotas to meet, and even literary parodies of Shakespeare, Italian grand opera, or almost any other subject that inspired him. After Lardner’s departure from the column, it would eventually return to being much more overtly sports-focused, giving Lardner’s time with the column a different feel compared to what a Wake reader a century later would experience.&lt;/p&gt;
+			&lt;p&gt;Lardner’s later and most famous short plays are commonly referred to as his “nonsense plays.” These plays are experimental and avant-garde, and they have been compared to the Dada art movement. While these plays could be staged, and some have been, their unorthodox and borderline nonsensical stage directions, which are intended for comedic effect, make them better suited to be read than performed, and some would be impractical if not outright impossible to stage precisely as written. Lardner’s short plays blend his deadpan comedic voice with a number of subjects that he found to be sources of inspiration, including baseball, his family, vaudeville, and opera.&lt;/p&gt;
 		</dc:description>
 		<dc:language>en-US</dc:language>
-		<dc:source>TRANSCRIPTION_URL</dc:source>
+		<dc:source>https://scholarworks.wmich.edu/cgi/viewcontent.cgi?article=2394&amp;context=dissertations</dc:source>
 		<dc:source>PAGE_SCANS_URL</dc:source>
 		<meta property="schema:wordCount">WORD_COUNT</meta>
 		<meta property="schema:educationalLevel">READING_EASE</meta>
-		<link href="EBOOK_WIKI_URL" rel="schema:sameAs"/>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
 		<meta property="rdf:type" refines="#vcs-repository">http://schema.org/SoftwareSourceCode</meta>
 		<link href="https://github.com/standardebooks/ring-lardner_short-plays" refines="#vcs-repository" rel="schema:codeRepository"/>
 		<dc:creator id="author">Ring Lardner</dc:creator>
 		<meta property="file-as" refines="#author">Lardner, Ring</meta>
-		<meta property="schema:alternateName" refines="#author">CONTRIBUTOR_FULL_NAME</meta>
+		<meta property="schema:alternateName" refines="#author">Ringgold Wilmer Lardner</meta>
 		<link href="https://en.wikipedia.org/wiki/Ring_Lardner" refines="#author" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n79023324.html" refines="#author" rel="schema:sameAs"/>
+		<meta property="role" refines="#author" scheme="marc:relators">ann</meta>
 		<meta property="role" refines="#author" scheme="marc:relators">aut</meta>
-		<dc:contributor id="artist">COVER_ARTIST_NAME</dc:contributor>
-		<meta property="file-as" refines="#artist">COVER_ARTIST_SORT</meta>
-		<link href="COVER_ARTIST_WIKI_URL" refines="#artist" rel="schema:sameAs"/>
-		<link href="COVER_ARTIST_NACOAF_URI" refines="#artist" rel="schema:sameAs"/>
+		<dc:contributor id="artist">Morston Constantine Ream</dc:contributor>
+		<meta property="file-as" refines="#artist">Ream, Morston Constantine</meta>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
-		<dc:contributor id="transcriber-1">TRANSCRIBER_1_NAME</dc:contributor>
-		<meta property="file-as" refines="#transcriber-1">TRANSCRIBER_1_SORT</meta>
-		<link href="TRANSCRIBER_1_URL" refines="#transcriber-1" rel="schema:url"/>
+		<dc:contributor id="transcriber-1">Scott Topping</dc:contributor>
+		<meta property="file-as" refines="#transcriber-1">Topping, Scott</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
-		<dc:contributor id="transcriber-2">TRANSCRIBER_2_NAME</dc:contributor>
-		<meta property="file-as" refines="#transcriber-2">TRANSCRIBER_2_SORT</meta>
-		<link href="TRANSCRIBER_2_URL" refines="#transcriber-2" rel="schema:url"/>
-		<meta property="role" refines="#transcriber-2" scheme="marc:relators">trc</meta>
-		<dc:contributor id="transcriber-3">Distributed Proofreaders</dc:contributor>
-		<meta property="file-as" refines="#transcriber-3">Distributed Proofreaders</meta>
-		<link href="https://www.pgdp.net/" refines="#transcriber-3" rel="schema:url"/>
-		<meta property="role" refines="#transcriber-3" scheme="marc:relators">trc</meta>
-		<dc:contributor id="producer-1">PRODUCER_NAME</dc:contributor>
-		<meta property="file-as" refines="#producer-1">PRODUCER_SORT</meta>
-		<link href="PRODUCER_URL" refines="#producer-1" rel="schema:url"/>
+		<dc:contributor id="producer-1">Jonathan Erdman</dc:contributor>
+		<meta property="file-as" refines="#producer-1">Erdman, Jonathan</meta>
+		<meta property="role" refines="#producer-1" scheme="marc:relators">ann</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">bkp</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">blw</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">cov</meta>
