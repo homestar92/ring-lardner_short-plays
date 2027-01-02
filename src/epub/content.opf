@@ -212,6 +212,8 @@
 		<dc:source>https://archive.org/details/sim_new-republic_1927-07-20_51_659</dc:source>
 		<!-- Abend di Anni Nouveau, page 3 -->
 		<dc:source>https://archive.org/details/brooklyn-eagle-1928-12-30-1</dc:source>
+		<!-- Quadroon, n13 -->
+		<dc:source>https://archive.org/details/sim_the-new-yorker_1931-12-19_7_44</dc:source>
 		<meta property="schema:wordCount">WORD_COUNT</meta>
 		<meta property="schema:educationalLevel">READING_EASE</meta>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
