@@ -11,3 +11,7 @@ The Bull Pen originally featured the real-life cast from its debut performance w
 Cora and Repartee at the Breakfast Table have an extra line in their Dramatis Personae headers. I followed the example of R.U.R. by Karel Čapek in order to handle that consistently.
 
 When multiple named personas were listed in the persona column in list form (for example, "Shylock and Padlock") I removed commas, the word "and" and separated them with br tags as specified in the "Complex Drama Formatting" guide.
+
+Quadroon is organized as if it were four shorter plays connected by one larger theme. Structurally, that's how I modeled it.
+
+Normally we would not leave a byline in place when it's identical to the author credit on the omnibus. I left the byline in Quadroon because there is a joke in the Author's Note that doesn't make sense without it.
