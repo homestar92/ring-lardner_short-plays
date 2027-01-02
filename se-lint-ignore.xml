@@ -54,6 +54,15 @@
 			<reason>hr elements in plays are unusual. Putting it in a row with colspan 2 was the suggestion from the mailing list thread.</reason>
 		</ignore>
 	</file>
+	<file path="quadroon.xhtml">
+		<ignore code="s-023">
+			<line>29</line>
+			<line>103</line>
+			<line>265</line>
+			<line>315</line>
+			<reason>“The Quadroon is being treated as a proper noun and is capitalized the way it is for that reason.</reason>
+		</ignore>
+	</file>
 	<file path="robert-takes-a-lesson.xhtml">
 		<ignore code="s-012">
 			<reason>hr elements in plays are unusual. Putting it in a row with colspan 2 was the suggestion from the mailing list thread.</reason>
