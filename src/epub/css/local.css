@@ -291,7 +291,7 @@ tr.together td + td{
 
 .dining-menu > p,
 #quadroon-part-2 .dining-menu li > p:not(:last-child),
-.program-notice > p {
+.program-notice > p{
 	font-style: italic;
 }
 
