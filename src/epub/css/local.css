@@ -272,3 +272,57 @@ tr.together td + td{
 	font-style: normal;
 }
 /* End Songs with verses */
+
+.dining-menu,
+.program-notice{
+	text-align: center;
+}
+
+.dining-menu p,
+.program-notice p{
+	text-indent: 0;
+}
+
+.dining-menu ul{
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.dining-menu > p,
+#quadroon-part-2 .dining-menu li > p:not(:last-child),
+.program-notice > p {
+	font-style: italic;
+}
+
+.dining-menu > header > p:first-of-type,
+.dining-menu > header > p:last-of-type{
+	font-variant: small-caps;
+}
+
+.dining-menu li > ul > li,
+#quadroon-part-2 .dining-menu > ul:last-of-type > li{
+	display: inline-block;
+	margin: 0 1em;
+}
+
+@media(max-width: 400px){
+	.dining-menu li > ul > li,
+	#quadroon-part-2 .dining-menu > ul:last-of-type > li{
+		display: block;
+	}
+}
+
+#quadroon-part-2 .dining-menu > header + ul,
+#quadroon-part-2 .dining-menu > p + ul + p,
+#quadroon-part-2 .dining-menu > ul + ul{
+	margin-top: .5em;
+}
+
+#quadroon-part-2 .dining-menu > header + ul::before,
+#quadroon-part-2 .dining-menu > p + ul + p::before,
+#quadroon-part-2 .dining-menu > ul + ul::before{
+	content: "—";
+	display: block;
+	margin-bottom: .5em;
+}
