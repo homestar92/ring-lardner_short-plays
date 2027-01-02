@@ -297,6 +297,7 @@
 		<item href="text/not-guilty.xhtml" id="not-guilty.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/on-the-bench.xhtml" id="on-the-bench.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/play-1913-and-1914.xhtml" id="play-1913-and-1914.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/quadroon.xhtml" id="quadroon.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/repartee-at-the-breakfast-table.xhtml" id="repartee-at-the-breakfast-table.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/robert-takes-a-lesson.xhtml" id="robert-takes-a-lesson.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/shall-they-have-the-vote.xhtml" id="shall-they-have-the-vote.xhtml" media-type="application/xhtml+xml"/>
@@ -413,6 +414,7 @@
 		<itemref idref="the-gelska-cup.xhtml"/>
 		<itemref idref="dinner-bridge.xhtml"/>
 		<itemref idref="abend-di-anni-nouveau.xhtml"/>
+		<itemref idref="quadroon.xhtml"/>
 		<itemref idref="endnotes.xhtml"/>
 		<itemref idref="colophon.xhtml"/>
 		<itemref idref="uncopyright.xhtml"/>
